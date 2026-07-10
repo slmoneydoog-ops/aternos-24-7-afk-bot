@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "crafthubmcDT.exaroton.me",
-    "port": 64173,
+    "ip": "crafthubmcDT.aternos.me",
+    "port": 39245,
     "version": "1.21.11",
     "try-creative": false
   },
@@ -31,9 +31,9 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Slobos!",
-        "I like to play Minecraft!"
+        "I'm the server protector",
+        "dont hack or spam!",
+        "Use hacks get ban"
       ]
     },
     "chat-log": true,
